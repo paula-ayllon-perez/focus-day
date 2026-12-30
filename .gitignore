@@ -1,0 +1,16 @@
+# Secretos y claves
+.env
+.env.*
+!.env.example
+*serviceAccount*.json
+*service-account*.json
+*firebase-adminsdk*.json
+
+# Firebase
+.firebase/
+.firebase-data/
+*-debug.log
+
+# Sistema
+.DS_Store
+Thumbs.db
